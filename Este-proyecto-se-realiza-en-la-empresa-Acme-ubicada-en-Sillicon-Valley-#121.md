@@ -7,5 +7,5 @@ Welcome to the demo_proyecto wiki!
 2.0 diseño del proyecto
     1. diseño de la base de datos
     2. diseño de interfaces para la aplicación de escritorio
-     
+     [INTRODUCCION](https://github.com/Wicho2715/demo_proyecto/wiki/introduccion)
 
