@@ -1,0 +1,1 @@
+aquí redactamos la introducción del proyecto
